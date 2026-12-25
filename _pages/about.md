@@ -73,7 +73,7 @@ redirect_from:
         <p class="publication-status">Master’s thesis · 2026</p>
         <h3><a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer">{{ page.thesis_title }}</a></h3>
         <p class="paper-authors"><strong>Yang Song</strong></p>
-        <p>Synapo learns which traits in specimen photographs help distinguish competing evolutionary trees. It achieved lower quartet error than image-based baselines on synthetic organisms, fish, and rove beetles.</p>
+        <p>A phylogenetic Boltzmann machine that learns visual characters from specimen photographs by contrasting alternative tree topologies.</p>
         <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
       </div>
     </article>
