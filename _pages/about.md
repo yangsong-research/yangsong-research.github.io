@@ -4,6 +4,7 @@ layout: home
 title: "Yang Song | Machine Learning Researcher"
 excerpt: "Yang Song develops Bayesian and agentic AI methods for science and health."
 author_profile: false
+ilora_proceedings_url: "https://proceedings.mlr.press/v306/song26ad.html"
 thesis_title: "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference"
 thesis_pdf_url: "https://curis.ku.dk/ws/files/592369911/master_thesis_Yang_Song.pdf"
 thesis_library_url: "https://soeg.kb.dk/discovery/fulldisplay?docid=alma99128980473005763&context=L&vid=45KBDK_KGL:KGL&lang=en&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,synapo"
@@ -53,15 +54,15 @@ redirect_from:
   </div>
   <div class="paper-list">
     <article class="paper-card">
-      <a class="paper-visual" href="https://arxiv.org/abs/2605.30179" target="_blank" rel="noopener noreferrer" aria-label="Open iLoRA on arXiv">
+      <a class="paper-visual" href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open iLoRA in the ICML 2026 proceedings">
         <img src="{{ '/images/ilora-framework.png' | relative_url }}" alt="Framework overview of iLoRA">
       </a>
       <div class="paper-copy">
         <p class="publication-status">ICML 2026</p>
-        <h3>iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis</h3>
+        <h3><a href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis</a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Yixuan Zhang, Lingfa Meng, Tongyuan Hu, Haizhou Shi, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
         <p>Bayesian graph-conditioned LoRA for jointly learning diagnostic predictions, latent interaction structures, and calibrated uncertainty.</p>
-        <a class="paper-link" href="https://arxiv.org/abs/2605.30179" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:2605.30179</a>
+        <a class="paper-link" href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-book-open" aria-hidden="true"></i> Proceedings</a>
       </div>
     </article>
     <article class="paper-card" id="synapo">
@@ -71,7 +72,7 @@ redirect_from:
       <div class="paper-copy">
         <p class="publication-status">Master’s thesis · 2026</p>
         <h3><a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer">{{ page.thesis_title }}</a></h3>
-        <p class="paper-authors"><strong>Yang Song</strong> · University of Copenhagen</p>
+        <p class="paper-authors"><strong>Yang Song</strong></p>
         <p>Synapo learns which traits in specimen photographs help distinguish competing evolutionary trees. It achieved lower quartet error than image-based baselines on synthetic organisms, fish, and rove beetles.</p>
         <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
       </div>
