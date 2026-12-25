@@ -4,6 +4,9 @@ layout: home
 title: "Yang Song | Machine Learning Researcher"
 excerpt: "Yang Song develops Bayesian and agentic AI methods for science and health."
 author_profile: false
+thesis_title: "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference"
+thesis_pdf_url: "https://curis.ku.dk/ws/files/592369911/master_thesis_Yang_Song.pdf"
+thesis_library_url: "https://soeg.kb.dk/discovery/fulldisplay?docid=alma99128980473005763&context=L&vid=45KBDK_KGL:KGL&lang=en&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,synapo"
 redirect_from:
   - /about/
   - /about.html
@@ -61,6 +64,18 @@ redirect_from:
         <a class="paper-link" href="https://arxiv.org/abs/2605.30179" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:2605.30179</a>
       </div>
     </article>
+    <article class="paper-card" id="synapo">
+      <a class="paper-visual" href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open Synapo (PDF)">
+        <img src="{{ '/images/synapo-framework.png' | relative_url }}" alt="Synapo learns visual traits from specimen photographs and uses them to infer an evolutionary tree." loading="lazy">
+      </a>
+      <div class="paper-copy">
+        <p class="publication-status">Master’s thesis · 2026</p>
+        <h3><a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer">{{ page.thesis_title }}</a></h3>
+        <p class="paper-authors"><strong>Yang Song</strong> · University of Copenhagen</p>
+        <p>Synapo learns which traits in specimen photographs help distinguish competing evolutionary trees. It achieved lower quartet error than image-based baselines on synthetic organisms, fish, and rove beetles.</p>
+        <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
+      </div>
+    </article>
     <article class="paper-card">
       <a class="paper-visual" href="https://arxiv.org/abs/2606.09433" target="_blank" rel="noopener noreferrer" aria-label="Open SLD on arXiv">
         <img src="{{ '/images/sld-framework.png' | relative_url }}" alt="Method overview of Subset Lattice Distillation">
@@ -106,7 +121,7 @@ redirect_from:
       <div>
         <h3>MSc in IT and Cognition</h3>
         <p class="timeline-place">University of Copenhagen · Denmark</p>
-        <p>Working on <em>Phylo-anything: Universal Phylogenetic Inference with Foundation Models</em>, co-supervised by <a href="https://scholar.google.com/citations?user=-vGMjmwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Anders Krogh</a> and <a href="https://sites.google.com/view/huanghengguan?usp=sharing" target="_blank" rel="noopener noreferrer">Asst. Prof. Hengguan Huang</a>.</p>
+        <p>I earned <strong>12/12</strong> for my thesis, <a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer"><em>{{ page.thesis_title }}</em></a>. My supervisors were <a href="https://scholar.google.com/citations?user=-vGMjmwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Anders Krogh</a> and <a href="https://sites.google.com/view/huanghengguan?usp=sharing" target="_blank" rel="noopener noreferrer">Asst. Prof. Hengguan Huang</a>.</p>
       </div>
     </article>
     <article class="timeline-item">

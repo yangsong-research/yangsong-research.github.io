@@ -326,6 +326,7 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 
 .paper-card {
   display: grid;
+  scroll-margin-top: calc(#{$masthead-height} + 1rem);
   grid-template-columns: minmax(280px, .85fr) minmax(0, 1.15fr);
   gap: clamp(1.5rem, 4vw, 3rem);
   align-items: center;
@@ -348,6 +349,8 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 .paper-visual:hover { box-shadow: 0 16px 40px var(--home-shadow); transform: translateY(-2px); }
 .paper-visual img { width: 100%; margin: 0; object-fit: contain; }
 .paper-copy h3 { max-width: 760px; margin: 0 0 .8rem; font-family: $serif; font-size: clamp(1.35rem, 2.6vw, 2rem); font-weight: 500; line-height: 1.22; }
+.paper-copy h3 a { color: inherit; text-decoration: none; }
+.paper-copy h3 a:hover, .paper-copy h3 a:focus-visible { color: var(--home-accent); text-decoration: underline; }
 .paper-copy > p:not(.publication-status) { max-width: 760px; color: var(--global-text-color-light); font-size: .9rem; }
 .paper-authors { color: var(--global-text-color) !important; }
 .paper-link { display: inline-flex; align-items: center; gap: .45rem; color: var(--home-accent); font-size: .82rem; font-weight: 750; text-decoration: none; }
