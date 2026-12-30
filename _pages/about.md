@@ -4,7 +4,12 @@ layout: home
 title: "Yang Song | Machine Learning Researcher"
 excerpt: "Yang Song develops Bayesian and agentic AI methods for science and health."
 author_profile: false
+ucph_url: "https://www.ku.dk/en"
+it_cognition_url: "https://www.ku.dk/studies/masters/it-and-cognition"
+ilora_pdf_url: "https://cdn.jsdelivr.net/gh/mlresearch/v306@main/assets/song26ad/song26ad.pdf"
 ilora_proceedings_url: "https://proceedings.mlr.press/v306/song26ad.html"
+synapo_arxiv: "2612.46814"
+phylobandits_arxiv: "2612.41627"
 thesis_title: "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference"
 thesis_pdf_url: "https://curis.ku.dk/ws/files/592369911/master_thesis_Yang_Song.pdf"
 thesis_library_url: "https://soeg.kb.dk/discovery/fulldisplay?docid=alma99128980473005763&context=L&vid=45KBDK_KGL:KGL&lang=en&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,synapo"
@@ -18,13 +23,13 @@ redirect_from:
     <a class="status-pill" href="#contact"><span class="status-pill__dot" aria-hidden="true"></span>Open to PhD positions · Spring/Summer 2027</a>
     <h1 id="hero-title">Hello, I’m <span>Yang Song</span> <small>(宋扬)</small>.</h1>
     <p class="home-hero__role">
-      <span>MSc student, University of Copenhagen</span>
+      <span>MSc student, <a href="{{ page.ucph_url }}" target="_blank" rel="noopener noreferrer">University of Copenhagen</a></span>
       <span>Copenhagen, Denmark</span>
     </p>
   </div>
   <div class="home-hero__copy">
     <p class="home-hero__lead">I develop Bayesian and agentic AI methods for scientific and biomedical problems.</p>
-    <p>I study <strong>IT and Cognition</strong> at the <strong>University of Copenhagen</strong>. My work spans Bayesian machine learning, AI agents, foundation models, and healthcare data science.</p>
+    <p>I study <a href="{{ page.it_cognition_url }}" target="_blank" rel="noopener noreferrer"><strong>IT and Cognition</strong></a> at the <a href="{{ page.ucph_url }}" target="_blank" rel="noopener noreferrer"><strong>University of Copenhagen</strong></a>. My work spans Bayesian machine learning, AI agents, foundation models, and healthcare data science.</p>
     <div class="interest-list" aria-label="Research interests">
       <span>Bayesian ML</span>
       <span>AI Agents</span>
@@ -53,40 +58,43 @@ redirect_from:
     </div>
   </div>
   <div class="paper-list">
-    <article class="paper-card">
-      <a class="paper-visual" href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open iLoRA in the ICML 2026 proceedings">
+    <article class="paper-card" id="ilora">
+      <div class="paper-visual">
         <img src="{{ '/images/ilora-framework.png' | relative_url }}" alt="Framework overview of iLoRA">
-      </a>
+      </div>
       <div class="paper-copy">
         <p class="publication-status">ICML 2026</p>
-        <h3><a href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis</a></h3>
+        <h3><a class="paper-pdf" href="{{ page.ilora_pdf_url }}" target="_blank" rel="noopener noreferrer" title="Open PDF">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis<span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Yixuan Zhang, Lingfa Meng, Tongyuan Hu, Haizhou Shi, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
         <p>Bayesian graph-conditioned LoRA for jointly learning diagnostic predictions, latent interaction structures, and calibrated uncertainty.</p>
         <a class="paper-link" href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-book-open" aria-hidden="true"></i> Proceedings</a>
       </div>
     </article>
     <article class="paper-card" id="synapo">
-      <a class="paper-visual" href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open Synapo (PDF)">
+      <div class="paper-visual">
         <img src="{{ '/images/synapo-framework.png' | relative_url }}" alt="Synapo learns visual traits from specimen photographs and uses them to infer an evolutionary tree." loading="lazy">
-      </a>
+      </div>
       <div class="paper-copy">
-        <p class="publication-status">Master’s thesis · 2026</p>
-        <h3><a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer">{{ page.thesis_title }}</a></h3>
-        <p class="paper-authors"><strong>Yang Song</strong></p>
+        <p class="publication-status">arXiv / Thesis · 2026</p>
+        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF">{{ page.thesis_title }}<span class="visually-hidden"> (PDF)</span></a></h3>
+        <p class="paper-authors"><strong>Yang Song</strong>, Yan Li, Lingfa Meng, Zhongxiang Dai, Samir Bhatt, and Hengguan Huang.</p>
         <p>A phylogenetic Boltzmann machine that learns visual characters from specimen photographs by contrasting alternative tree topologies.</p>
-        <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
+        <div class="paper-links">
+          <a class="paper-link" href="https://arxiv.org/abs/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="Synapo on arXiv"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
+          <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
+        </div>
       </div>
     </article>
-    <article class="paper-card">
-      <a class="paper-visual" href="https://arxiv.org/abs/2606.09433" target="_blank" rel="noopener noreferrer" aria-label="Open SLD on arXiv">
-        <img src="{{ '/images/sld-framework.png' | relative_url }}" alt="Method overview of Subset Lattice Distillation">
-      </a>
+    <article class="paper-card" id="phylobandits">
+      <div class="paper-visual">
+        <img src="{{ '/images/phylobandits-framework.png' | relative_url }}" alt="PhyloBandits weighs the cost, coverage, and accuracy of five routes for inferring evolutionary relationships." loading="lazy">
+      </div>
       <div class="paper-copy">
-        <p class="publication-status">Preprint · 2026</p>
-        <h3>Evidence Acquisition and Stopping via Lattice Distillation</h3>
-        <p class="paper-authors">Yixuan Zhang, <strong>Yang Song</strong>, Jiayi Zhang, Jingqi Sun, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
-        <p>Subset Lattice Distillation: planning cost-aware query/stop decisions over evidence-subset lattices and distilling them into an online controller, evaluated on influenza monitoring.</p>
-        <a class="paper-link" href="https://arxiv.org/abs/2606.09433" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:2606.09433</a>
+        <p class="publication-status">arXiv · 2026</p>
+        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF">PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference<span class="visually-hidden"> (PDF)</span></a></h3>
+        <p class="paper-authors"><strong>Yang Song</strong>, Lingfa Meng, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
+        <p>PhyloBandits chooses which evidence to collect within a budget by estimating how many evolutionary relationships each method can resolve and how accurately.</p>
+        <a class="paper-link" href="https://arxiv.org/abs/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="PhyloBandits on arXiv"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
       </div>
     </article>
   </div>
@@ -113,24 +121,24 @@ redirect_from:
       <p class="timeline-date">Jun 2026 — Aug 2026</p>
       <div>
         <h3>Research Assistant</h3>
-        <p class="timeline-place">School of Data Science, The Chinese University of Hong Kong, Shenzhen · Full-time</p>
+        <p class="timeline-place"><a href="https://sds.cuhk.edu.cn/en" target="_blank" rel="noopener noreferrer">School of Data Science</a>, <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener noreferrer">The Chinese University of Hong Kong, Shenzhen</a> · Full-time</p>
         <p>Supervised by <a href="https://daizhongxiang.github.io/" target="_blank" rel="noopener noreferrer">Asst. Prof. Zhongxiang Dai</a>.</p>
       </div>
     </article>
     <article class="timeline-item">
       <p class="timeline-date">2024 — Present</p>
       <div>
-        <h3>MSc in IT and Cognition</h3>
-        <p class="timeline-place">University of Copenhagen · Denmark</p>
-        <p>I earned <strong>12/12</strong> for my thesis, <a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer"><em>{{ page.thesis_title }}</em></a>. My supervisors were <a href="https://scholar.google.com/citations?user=-vGMjmwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Anders Krogh</a> and <a href="https://sites.google.com/view/huanghengguan?usp=sharing" target="_blank" rel="noopener noreferrer">Asst. Prof. Hengguan Huang</a>.</p>
+        <h3><a href="{{ page.it_cognition_url }}" target="_blank" rel="noopener noreferrer">MSc in IT and Cognition</a></h3>
+        <p class="timeline-place"><a href="{{ page.ucph_url }}" target="_blank" rel="noopener noreferrer">University of Copenhagen</a> · Denmark</p>
+        <p>I earned <strong>12/12</strong> for my master’s thesis, <a href="{{ page.thesis_pdf_url }}" target="_blank" rel="noopener noreferrer"><em>{{ page.thesis_title }}</em></a>. My supervisors were <a href="https://scholar.google.com/citations?user=-vGMjmwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Anders Krogh</a> and <a href="https://sites.google.com/view/huanghengguan?usp=sharing" target="_blank" rel="noopener noreferrer">Asst. Prof. Hengguan Huang</a>. The thesis is available through the <a href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer">Royal Danish Library</a>.</p>
       </div>
     </article>
     <article class="timeline-item">
       <p class="timeline-date">2019 — 2023</p>
       <div>
-        <h3>BSc(Eng) in Internet of Things Engineering</h3>
-        <p class="timeline-place">Queen Mary University of London & Beijing University of Posts and Telecommunications</p>
-        <p>Joint programme. My undergraduate thesis, <em>Real-time Behaviour Anomaly Detection for Industrial Robot Arms on Edge Computing</em>, was supervised by <a href="https://scholar.google.com/citations?user=HZ10QK4AAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Prof. Jonathan Loo</a>.</p>
+        <h3><a href="https://curriculum.qmul.ac.uk/course/2026/U900163" target="_blank" rel="noopener noreferrer">BSc(Eng) in Internet of Things Engineering</a></h3>
+        <p class="timeline-place"><a href="https://www.qmul.ac.uk/" target="_blank" rel="noopener noreferrer">Queen Mary University of London</a> &amp; <a href="https://english.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications</a></p>
+        <p>As part of the <a href="https://www.qmul.ac.uk/global/partnerships/jointprogrammes/bupt/" target="_blank" rel="noopener noreferrer">joint programme</a>, I completed my undergraduate thesis, <em>Real-time Behaviour Anomaly Detection for Industrial Robot Arms on Edge Computing</em>, under the supervision of <a href="https://scholar.google.com/citations?user=HZ10QK4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Jonathan Loo</a>.</p>
       </div>
     </article>
     <article class="timeline-item">
