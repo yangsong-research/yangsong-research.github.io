@@ -5,3 +5,16 @@ layout: default
 <main id="main" class="academic-home" role="main">
   {{ content }}
 </main>
+
+<script>
+  document.querySelectorAll(".paper-title").forEach((title) => {
+    const link = title.closest("a");
+    const clearHover = () => title.classList.remove("is-hovered");
+    title.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "touch" && !event.buttons) title.classList.add("is-hovered");
+    });
+    title.addEventListener("pointerleave", clearHover);
+    link.addEventListener("pointerdown", clearHover);
+    link.addEventListener("click", clearHover);
+  });
+</script>

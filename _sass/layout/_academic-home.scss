@@ -373,7 +373,7 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 .paper-pdf::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 1.25rem; }
 .paper-pdf:hover, .paper-pdf:focus-visible { color: var(--home-accent); text-decoration: none; }
 .paper-title { position: relative; z-index: 2; }
-.paper-title:hover { text-decoration: underline; }
+.paper-title.is-hovered:hover { text-decoration: underline; }
 .paper-pdf:focus-visible { outline: none; }
 .paper-pdf:focus-visible::after, .paper-link:focus-visible { outline: 2px solid var(--home-accent); outline-offset: 3px; }
 .paper-copy > p:not(.publication-status) { max-width: 760px; color: var(--global-text-color-light); font-size: .9rem; }
