@@ -121,11 +121,6 @@ a {
     @extend %tab-focus;
   }
 
-  // Keep the keyboard focus ring without leaving an outline after a click.
-  &:focus:not(:focus-visible) {
-    outline: none;
-  }
-
   &:hover,
   &:active {
     outline: 0;

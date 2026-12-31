@@ -50,18 +50,12 @@ redirect_from:
 </section>
 
 <section class="home-section" id="publications" aria-labelledby="publications-title">
-  <div class="section-heading">
-    <p class="section-number">01</p>
-    <div>
-      <p class="eyebrow">Research output</p>
-      <h2 id="publications-title">Featured research</h2>
-    </div>
-  </div>
+  <h2 class="section-heading" id="publications-title">Featured research</h2>
   <div class="paper-list">
     <article class="paper-card" id="ilora">
-      <div class="paper-visual">
+      <a class="paper-visual" href="{{ page.ilora_pdf_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open iLoRA (PDF)">
         <img src="{{ '/images/ilora-framework.png' | relative_url }}" alt="Framework overview of iLoRA">
-      </div>
+      </a>
       <div class="paper-copy">
         <p class="publication-status">ICML 2026</p>
         <h3><a class="paper-pdf" href="{{ page.ilora_pdf_url }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis</span><span class="visually-hidden"> (PDF)</span></a></h3>
@@ -71,43 +65,37 @@ redirect_from:
       </div>
     </article>
     <article class="paper-card" id="synapo">
-      <div class="paper-visual">
+      <a class="paper-visual" href="https://arxiv.org/pdf/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="Open Synapo (PDF)">
         <img src="{{ '/images/synapo-framework.png' | relative_url }}" alt="Synapo learns visual traits from specimen photographs and uses them to infer an evolutionary tree." loading="lazy">
-      </div>
+      </a>
       <div class="paper-copy">
-        <p class="publication-status">arXiv / Thesis · 2026</p>
+        <p class="publication-status">Preprint / Thesis · 2026</p>
         <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">{{ page.thesis_title }}</span><span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Yan Li, Lingfa Meng, Zhongxiang Dai, Samir Bhatt, and Hengguan Huang.</p>
         <p>A phylogenetic Boltzmann machine that learns visual characters from specimen photographs by contrasting alternative tree topologies.</p>
         <div class="paper-links">
-          <a class="paper-link" href="https://arxiv.org/abs/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="Synapo on arXiv"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
+          <a class="paper-link" href="https://arxiv.org/abs/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:{{ page.synapo_arxiv }}</a>
           <a class="paper-link" href="{{ page.thesis_library_url | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-building-columns" aria-hidden="true"></i> Royal Danish Library</a>
         </div>
       </div>
     </article>
     <article class="paper-card" id="phylobandits">
-      <div class="paper-visual">
+      <a class="paper-visual" href="https://arxiv.org/pdf/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="Open PhyloBandits (PDF)">
         <img src="{{ '/images/phylobandits-framework.png' | relative_url }}" alt="PhyloBandits weighs the cost, coverage, and accuracy of five routes for inferring evolutionary relationships." loading="lazy">
-      </div>
+      </a>
       <div class="paper-copy">
-        <p class="publication-status">arXiv · 2026</p>
+        <p class="publication-status">Preprint · 2026</p>
         <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference</span><span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Lingfa Meng, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
         <p>PhyloBandits chooses which evidence to collect within a budget by estimating how many evolutionary relationships each method can resolve and how accurately.</p>
-        <a class="paper-link" href="https://arxiv.org/abs/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="PhyloBandits on arXiv"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
+        <a class="paper-link" href="https://arxiv.org/abs/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:{{ page.phylobandits_arxiv }}</a>
       </div>
     </article>
   </div>
 </section>
 
 <section class="home-section" id="experience" aria-labelledby="experience-title">
-  <div class="section-heading">
-    <p class="section-number">02</p>
-    <div>
-      <p class="eyebrow">Background</p>
-      <h2 id="experience-title">Education & experience</h2>
-    </div>
-  </div>
+  <h2 class="section-heading" id="experience-title">Education & experience</h2>
   <div class="timeline">
     <article class="timeline-item">
       <p class="timeline-date">May 2026 — Present</p>
@@ -153,13 +141,7 @@ redirect_from:
 </section>
 
 <section class="home-section" id="awards" aria-labelledby="awards-title">
-  <div class="section-heading">
-    <p class="section-number">03</p>
-    <div>
-      <p class="eyebrow">Recognition</p>
-      <h2 id="awards-title">Awards & service</h2>
-    </div>
-  </div>
+  <h2 class="section-heading" id="awards-title">Awards & service</h2>
   <div class="timeline">
     <article class="timeline-item">
       <p class="timeline-date">2026</p>
@@ -179,8 +161,8 @@ redirect_from:
 </section>
 
 <section class="contact-panel" id="contact" aria-labelledby="contact-title">
-  <p class="eyebrow">Let’s connect</p>
-  <h2 id="contact-title">Research, collaboration, or PhD opportunities.</h2>
+  <h2 id="contact-title">Let’s connect</h2>
+  <p>Research, collaboration, or PhD opportunities.</p>
   <p>I am especially interested in PhD opportunities beginning in Spring or Summer 2027.</p>
   <div class="email-list" aria-label="Email addresses">
     <p><span>University</span> rkm483 [at] alumni [dot] ku [dot] dk</p>

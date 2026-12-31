@@ -2,8 +2,8 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
+      <nav id="site-nav" class="greedy-nav" aria-label="Main">
+        <button type="button" class="hidden" aria-label="More navigation" aria-controls="more-links" aria-expanded="false"><span class="navicon"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist">
             <a href="{{ base_path }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>
@@ -34,8 +34,29 @@
             </a>
           </li>
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul id="more-links" class="hidden-links hidden"></ul>
       </nav>
     </div>
   </div>
 </div>
+
+<script>
+  (() => {
+    const button = document.querySelector('#site-nav button');
+    const menu = document.getElementById('more-links');
+    const isOpen = () => !menu.classList.contains('hidden');
+
+    /* The existing navigation plugin controls visibility on click and resize. */
+    new MutationObserver(() => button.setAttribute('aria-expanded', String(isOpen())))
+      .observe(menu, { attributes: true, attributeFilter: ['class'] });
+    document.addEventListener('click', (event) => {
+      if (isOpen() && !button.contains(event.target)) button.click();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && isOpen()) {
+        button.click();
+        button.focus();
+      }
+    });
+  })();
+</script>
