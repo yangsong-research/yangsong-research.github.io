@@ -26,7 +26,25 @@ body {
   -webkit-backdrop-filter: blur(18px);
 }
 
-.masthead__menu-item--lg a { letter-spacing: -.02em; }
+.masthead__menu-item--lg a {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .35rem 0;
+  color: var(--global-text-color);
+  letter-spacing: -.02em;
+  white-space: nowrap;
+}
+
+.masthead__menu-item--lg img {
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+}
+
+html[data-theme="dark"] .masthead__menu-item--lg img {
+  outline: 1px solid rgba(149, 199, 183, .6);
+}
 
 #color-theme-toggle a {
   display: inline-flex;
@@ -414,6 +432,7 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 }
 
 @media (max-width: 540px) {
+  .masthead__menu-item--lg { padding-right: 0; }
   .home-meta { display: grid; }
   .home-meta span + span::before { display: none; }
   .profile-links { display: grid; grid-template-columns: 1fr; }
