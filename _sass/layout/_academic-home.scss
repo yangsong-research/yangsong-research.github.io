@@ -169,8 +169,8 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 .home-hero h1 small { font-size: .4em; font-weight: 500; letter-spacing: -.03em; white-space: nowrap; }
 .home-hero__lead { max-width: 720px; font-size: clamp(1.35rem, 2.4vw, 2rem) !important; line-height: 1.35; }
 .home-hero__copy > p:not(.eyebrow):not(.home-hero__lead) { max-width: 700px; color: var(--global-text-color-light); font-size: 1.08rem; }
-.home-hero__role a, .home-hero__copy > p a { color: var(--home-accent); text-decoration: none; }
-.home-hero__role a:hover, .home-hero__copy > p a:hover { text-decoration: underline; }
+.home-hero__copy > p a { color: var(--home-accent); text-decoration: none; }
+.home-hero__copy > p a:hover { text-decoration: underline; }
 
 .home-meta {
   display: flex;
@@ -371,7 +371,9 @@ html[data-theme="dark"] .academic-home { --global-text-color-light: #d8dfdc; }
 /* Extend the PDF link over the card, keeping the source links above it. */
 .paper-pdf { color: inherit; text-decoration: none; }
 .paper-pdf::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 1.25rem; }
-.paper-pdf:hover, .paper-pdf:focus-visible { color: var(--home-accent); text-decoration: underline; }
+.paper-pdf:hover, .paper-pdf:focus-visible { color: var(--home-accent); text-decoration: none; }
+.paper-title { position: relative; z-index: 2; }
+.paper-title:hover { text-decoration: underline; }
 .paper-pdf:focus-visible { outline: none; }
 .paper-pdf:focus-visible::after, .paper-link:focus-visible { outline: 2px solid var(--home-accent); outline-offset: 3px; }
 .paper-copy > p:not(.publication-status) { max-width: 760px; color: var(--global-text-color-light); font-size: .9rem; }

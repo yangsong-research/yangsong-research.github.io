@@ -23,7 +23,7 @@ redirect_from:
     <a class="status-pill" href="#contact"><span class="status-pill__dot" aria-hidden="true"></span>Open to PhD positions · Spring/Summer 2027</a>
     <h1 id="hero-title">Hello, I’m <span>Yang Song</span> <small>(宋扬)</small>.</h1>
     <p class="home-hero__role">
-      <span>MSc student, <a href="{{ page.ucph_url }}" target="_blank" rel="noopener noreferrer">University of Copenhagen</a></span>
+      <span>MSc student, University of Copenhagen</span>
       <span>Copenhagen, Denmark</span>
     </p>
   </div>
@@ -64,7 +64,7 @@ redirect_from:
       </div>
       <div class="paper-copy">
         <p class="publication-status">ICML 2026</p>
-        <h3><a class="paper-pdf" href="{{ page.ilora_pdf_url }}" target="_blank" rel="noopener noreferrer" title="Open PDF">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis<span class="visually-hidden"> (PDF)</span></a></h3>
+        <h3><a class="paper-pdf" href="{{ page.ilora_pdf_url }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis</span><span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Yixuan Zhang, Lingfa Meng, Tongyuan Hu, Haizhou Shi, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
         <p>Bayesian graph-conditioned LoRA for jointly learning diagnostic predictions, latent interaction structures, and calibrated uncertainty.</p>
         <a class="paper-link" href="{{ page.ilora_proceedings_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-book-open" aria-hidden="true"></i> Proceedings</a>
@@ -76,7 +76,7 @@ redirect_from:
       </div>
       <div class="paper-copy">
         <p class="publication-status">arXiv / Thesis · 2026</p>
-        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF">{{ page.thesis_title }}<span class="visually-hidden"> (PDF)</span></a></h3>
+        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.synapo_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">{{ page.thesis_title }}</span><span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Yan Li, Lingfa Meng, Zhongxiang Dai, Samir Bhatt, and Hengguan Huang.</p>
         <p>A phylogenetic Boltzmann machine that learns visual characters from specimen photographs by contrasting alternative tree topologies.</p>
         <div class="paper-links">
@@ -91,7 +91,7 @@ redirect_from:
       </div>
       <div class="paper-copy">
         <p class="publication-status">arXiv · 2026</p>
-        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF">PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference<span class="visually-hidden"> (PDF)</span></a></h3>
+        <h3><a class="paper-pdf" href="https://arxiv.org/pdf/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" title="Open PDF"><span class="paper-title">PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference</span><span class="visually-hidden"> (PDF)</span></a></h3>
         <p class="paper-authors"><strong>Yang Song</strong>, Lingfa Meng, Hao Wang, Samir Bhatt, and Hengguan Huang.</p>
         <p>PhyloBandits chooses which evidence to collect within a budget by estimating how many evolutionary relationships each method can resolve and how accurately.</p>
         <a class="paper-link" href="https://arxiv.org/abs/{{ page.phylobandits_arxiv }}" target="_blank" rel="noopener noreferrer" aria-label="PhyloBandits on arXiv"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>
